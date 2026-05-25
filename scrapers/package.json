@@ -1,0 +1,14 @@
+{
+  "name": "pokemon-tracker-scrapers",
+  "version": "1.0.0",
+  "description": "Playwright scrapers for NZ retail sites",
+  "type": "module",
+  "scripts": {
+    "scrape": "node scrape.js"
+  },
+  "dependencies": {
+    "playwright": "^1.40.0",
+    "playwright-extra": "^4.3.6",
+    "puppeteer-extra-plugin-stealth": "^2.11.2"
+  }
+}

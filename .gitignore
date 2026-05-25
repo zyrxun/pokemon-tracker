@@ -1,0 +1,29 @@
+# Binary
+pokemon-tracker
+
+# Go
+*.test
+*.out
+dist/
+
+# Next.js
+web/.next/
+web/node_modules/
+web/.env.local
+web/.env*.local
+
+# SQLite
+*.db
+*.db-wal
+*.db-shm
+
+# Playwright / scraper
+scrapers/node_modules/
+scrapers/*.har
+
+# macOS
+.DS_Store
+
+# Credentials / local config
+.env
+*.env
